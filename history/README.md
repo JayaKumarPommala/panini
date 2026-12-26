@@ -1,0 +1,55 @@
+# Historical checkpoints
+
+[Home](../README.md) · [116 archived checkpoints](CHECKPOINT_INDEX.json)
+
+The files below came from the published cumulative D1061 snapshot. Earlier archives are indexed, not duplicated. The original file paths and hashes are preserved in [RELOCATION_MAP.csv](../RELOCATION_MAP.csv).
+
+| Checkpoint | Documents |
+|---|---|
+| [E3-3972](E3-3972/README.md) | 4 |
+| [E3-3976](E3-3976/README.md) | 5 |
+| [E3-3983](E3-3983/README.md) | 5 |
+| [E3-3983-D733](E3-3983-D733/README.md) | 5 |
+| [E3-3983-D741](E3-3983-D741/README.md) | 5 |
+| [E3-3983-D749](E3-3983-D749/README.md) | 5 |
+| [E3-3983-D757](E3-3983-D757/README.md) | 5 |
+| [E3-3983-D765](E3-3983-D765/README.md) | 5 |
+| [E3-3983-D773](E3-3983-D773/README.md) | 5 |
+| [E3-3983-D781](E3-3983-D781/README.md) | 5 |
+| [E3-3983-D789](E3-3983-D789/README.md) | 5 |
+| [E3-3983-D797](E3-3983-D797/README.md) | 5 |
+| [E3-3983-D805](E3-3983-D805/README.md) | 5 |
+| [E3-3983-D813](E3-3983-D813/README.md) | 5 |
+| [E3-3983-D821](E3-3983-D821/README.md) | 5 |
+| [E3-3983-D829](E3-3983-D829/README.md) | 5 |
+| [E3-3983-D837](E3-3983-D837/README.md) | 5 |
+| [E3-3983-D845](E3-3983-D845/README.md) | 5 |
+| [E3-3983-D853](E3-3983-D853/README.md) | 5 |
+| [E3-3983-D861](E3-3983-D861/README.md) | 5 |
+| [E3-3983-D869](E3-3983-D869/README.md) | 5 |
+| [E3-3983-D877](E3-3983-D877/README.md) | 5 |
+| [E3-3983-D885](E3-3983-D885/README.md) | 5 |
+| [E3-3983-D893](E3-3983-D893/README.md) | 5 |
+| [E3-3983-D901](E3-3983-D901/README.md) | 5 |
+| [E3-3983-D909](E3-3983-D909/README.md) | 4 |
+| [E3-3983-D917](E3-3983-D917/README.md) | 5 |
+| [E3-3983-D925](E3-3983-D925/README.md) | 4 |
+| [E3-3983-D933](E3-3983-D933/README.md) | 5 |
+| [E3-3983-D941](E3-3983-D941/README.md) | 4 |
+| [E3-3983-D949](E3-3983-D949/README.md) | 4 |
+| [E3-3983-D957](E3-3983-D957/README.md) | 4 |
+| [E3-3983-D965](E3-3983-D965/README.md) | 4 |
+| [E3-3983-D973](E3-3983-D973/README.md) | 4 |
+| [E3-3983-D981](E3-3983-D981/README.md) | 4 |
+| [E3-3983-D989](E3-3983-D989/README.md) | 4 |
+| [E3-3983-D997](E3-3983-D997/README.md) | 4 |
+| [E3-3983-D1005](E3-3983-D1005/README.md) | 5 |
+| [E3-3983-D1013](E3-3983-D1013/README.md) | 4 |
+| [E3-3983-D1021](E3-3983-D1021/README.md) | 4 |
+| [E3-3983-D1029](E3-3983-D1029/README.md) | 4 |
+| [E3-3983-D1037](E3-3983-D1037/README.md) | 4 |
+| [E3-3983-D1045](E3-3983-D1045/README.md) | 4 |
+| [E3-3983-D1053](E3-3983-D1053/README.md) | 4 |
+| [E3-3983-D1061](E3-3983-D1061/README.md) | 6 |
+
+[Original publication metadata](publication-2026-12-26/)
