@@ -1,0 +1,52 @@
+[
+  {
+    "corpus": "Mahābhāṣya",
+    "id": "1.1.11",
+    "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/प्रथमोऽध्यायः/प्रथमः_पादः",
+    "locator": "493–525",
+    "status": "Direct local examination: pluta visibility, three definitions, śī/luk, प्रत्ययलक्षण; no manuscript authentication"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "1.2.4",
+    "original": "इन्द्रवायू इमे",
+    "source": "https://vmlt.in/rigveda/01/002/4",
+    "status": "Saṃhitā and Padapāṭha inspected"
+  },
+  {
+    "corpus": "Mahābhārata",
+    "id": "12.176.12",
+    "original": "मणीवोष्ट्रस्य",
+    "source": "https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/12_shAntiparva/03_moxadharmaparva/176_mankigItAyAm/",
+    "status": "Kumbhakonam and Palimaru displays; separated मणी वोष्ट्रस्य and commentary वाशब्द इवार्थे; rival 12.177.12 locator not verified"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "1.93.3",
+    "original": "अग्नीषोमा",
+    "source": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc829988.html",
+    "status": "Saṃhitā and Padapāṭha inspected"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "3.8.2",
+    "original": "महते सौभगाय",
+    "source": "https://rigveda.sanatana.in/describe/rikMandala/3.8.2",
+    "status": "Saṃhitā and Padapāṭha inspected"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "3.8.11",
+    "original": "महते सौभगाय",
+    "source": "https://rigveda.sanatana.in/describe/rikMandala/3.8.11",
+    "status": "Saṃhitā and Padapāṭha inspected"
+  },
+  {
+    "corpus": "Mahābhāṣya / supplementary proposition",
+    "id": "8.2.15",
+    "original": "छन्दसीरो बहुलमिति वक्तव्यम्",
+    "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/अष्टमोऽध्यायः/द्वितीयः_पादः",
+    "additional_source": "https://ashtadhyayi.github.io/sutra-details/?sutra=8.2.15",
+    "status": "Direct local examination, damaged primary electronic display cross-checked; no independent vārttika number assigned"
+  }
+]

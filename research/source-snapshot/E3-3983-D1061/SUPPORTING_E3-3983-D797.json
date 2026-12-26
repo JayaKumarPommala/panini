@@ -1,0 +1,55 @@
+{
+  "Mahābhāṣya": [
+    {
+      "id": "1.1.7",
+      "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/1/01/04_1.1.4-1.1.10/",
+      "note": "aggregate vs pair debate; avagraha discussion; masj supplementary treatment, no universal decision"
+    },
+    {
+      "id": "3.1.7",
+      "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/3/01/",
+      "note": "1717 objection to explicit dhātu wording; desire-san recursion debate, non-desire san distinguished"
+    }
+  ],
+  "Vārttika": [
+    {
+      "id": "3.1.7",
+      "note": "1717 objection separately recorded; Kāśikā āśaṅkā extension and desire-san restriction separately recorded"
+    },
+    {
+      "id": "4.1.7",
+      "note": "वनो न हशः commentary and Mādhavīya corroboration; attribution not independently checked in Bhāṣya"
+    }
+  ],
+  "Gaṇapāṭha": {
+    "id": 245,
+    "Kāśikā_and_SanskritVidya": [
+      "स्वागत",
+      "स्वध्वर",
+      "स्वङ्ग",
+      "व्यङ्ग",
+      "व्यड",
+      "व्यवहार",
+      "स्वपति"
+    ],
+    "ashtadhyayi_additional": "स्वपिति",
+    "sources": [
+      "https://sanskritvidya.com/library/ganapatha/15",
+      "https://ashtadhyayi.com/ganapath?highlight=%E0%A4%B0%E0%A4%B5&scroll=ganapath-11&search="
+    ],
+    "status": "Unresolved edition difference; no merge"
+  },
+  "Dhātupāṭha": {
+    "root": "युध्",
+    "meaning": "सम्प्रहारे",
+    "source": "https://sanskrit.uohyd.ac.in/scl/dhaatupaatha/files/mA814.html",
+    "locator": "Mādhavīya 814; Nyāsa serial 1173 not reconciled",
+    "note": "sahayudhvā feminine counterexample corroborated"
+  },
+  "Māheśvara": {
+    "source": "https://sa.wikisource.org/wiki/अष्टाध्यायी_हिन्दी_व्याख्या_सहितम्/माहेश्वर_सूत्राणि",
+    "note": "14 sequences displayed; hal spans consonantal tokens from h in sequence 5 to l-marker in 14; repeated h is a positional token, not distinct phoneme; no manuscript collation"
+  },
+  "Uṇādi": "No fresh examination; inherited evidence retained",
+  "coverage": "No globally unique supporting-corpus increase asserted."
+}

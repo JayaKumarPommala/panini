@@ -1,0 +1,39 @@
+{
+  "Mahābhāṣya": {
+    "2.2.2": {
+      "source": "https://ashtadhyayi.com/bhashya/22",
+      "evidence": "समप्रविभागे नपुंसकलिङ्गः, अवयवाची पुल्लिङ्गः; aggregate rāśi considered a single substrate"
+    },
+    "6.3.2": {
+      "source": "https://ashtadhyayi.com/bhashya/65",
+      "supplementary": [
+        {
+          "id": "6391",
+          "text": "पञ्चमीप्रकरणे ब्राह्मणाच्छंसिन उपसंख्यानम्"
+        },
+        {
+          "id": "6392",
+          "text": "अन्यार्थे च"
+        }
+      ]
+    }
+  },
+  "Māheśvara": {
+    "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/meta/articles/svarUpaH/mAheshvara-sUtrANi/",
+    "sequence": "अ इ उण् | ऋ ऌक् | ए ओङ् | ऐ औच् | ह य व रट् | लण् | ञ म ङ ण नम् | झ भञ् | घ ढ धष् | ज ब ग ड दश् | ख फ छ ठ थ च ट तव् | क पय् | श ष सर् | हल्",
+    "status": "14 rechecked; eṅ relevant to 1.1.2; no globally unique increase"
+  },
+  "Gaṇapāṭha": "6.3.2 group linked to 2.1.39 by Nyāsa, not separately listed; no fresh independent Gaṇapāṭha collation",
+  "Uṇādi": "3.1.2 commentary only; no independent collation",
+  "Dhātupāṭha": {
+    "id": "1.1151",
+    "accented": "डुप॒चँ॑ष् पा॒के",
+    "unaccented": "डुपचष् पाके",
+    "sources": [
+      "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html",
+      "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha.html"
+    ],
+    "status": "Local recheck linked to अहं पचे under 1.1.2; no new unique position claimed"
+  },
+  "novelty": "No globally unique supporting coverage increase claimed"
+}

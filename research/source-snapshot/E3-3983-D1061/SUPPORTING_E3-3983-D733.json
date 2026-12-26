@@ -1,0 +1,46 @@
+{
+  "Mahābhāṣya": [
+    {
+      "rule": "1.4.108",
+      "source": "https://sanskritvidya.com/hi/panini/1/4/108",
+      "finding": "mixed participants; first person over second in ordinary qualified case; supplementary debate retained"
+    },
+    {
+      "rule": "4.2.36",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/चतुर्थोऽध्यायः/द्वितीयः_पादः",
+      "locator": "283–299",
+      "propositions": {
+        "5352": "पितृमातृभ्यां भ्रातरि व्यड्डुलचौ",
+        "5353": "मातृपितृभ्यां पितरि डामहच्",
+        "5354": "मातरि षिच्च",
+        "5355": "महो वा छन्दस्यानङोऽवग्रहदर्शनात्"
+      }
+    }
+  ],
+  "Gaṇapāṭha": {
+    "rule": "8.3.110",
+    "sources": [
+      "https://www.ashtadhyayi.com/ganapath?highlight=%E0%A4%86%E0%A4%B2&scroll=ganapath-62&search=",
+      "https://sanskritvidya.com/hi/library/ganapatha/15"
+    ],
+    "variants": "group 258 longer list, including बृहस्पतिसव and शकुनिसवन; Sanskrit Vidya shorter list and अस्वसनिम् display; no merged canon"
+  },
+  "Vedic": {
+    "rule": "7.2.34",
+    "source": "https://vedshala.org/rigveda/10/178/1",
+    "locator": "RV 10.178.1",
+    "occurrence": "तरुतारम्",
+    "status": "attestation only"
+  },
+  "Māheśvara": {
+    "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/meta/articles/svarUpaH/mAheshvara-sUtrANi/",
+    "status": "14-unit display rechecked, no new unique count; no manuscript audit"
+  },
+  "Dhātupāṭha": {
+    "status": "Kāśikā/Nyāsa lexical references only; independent index not recovered this run"
+  },
+  "Uṇādi": {
+    "status": "6.2.1 commentary refers to यूप derivation; independent text not checked"
+  },
+  "new_unique_supporting_count_claimed": false
+}

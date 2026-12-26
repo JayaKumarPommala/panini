@@ -1,0 +1,51 @@
+[
+  {
+    "corpus": "Mahābhāṣya / Vārttika",
+    "identifier": "5.1.130 / display 5698",
+    "text": "अण्प्रकरणे श्रोत्रियस्य घलोपश्च",
+    "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/पञ्चमोऽध्यायः/प्रथमः_पादः",
+    "status": "Independent electronic Mahābhāṣya passage; compare यलोप in Kāśikā; manuscript not checked"
+  },
+  {
+    "corpus": "Gaṇapāṭha",
+    "identifier": "युवादि 154 / 168",
+    "text": "युवन् स्थविर होतृ यजमान कमण्डलु; differing lists and पुरुषासे",
+    "source": "https://sa.wikisource.org/wiki/अष्टाध्यायी-गणपाठः; https://ashtadhyayi.com/ganapath?highlight=%E0%A4%B5%E0%A4%BF&scroll=ganapath-15&search=",
+    "status": "Additional witnesses compared locally; group reconciliation incomplete"
+  },
+  {
+    "corpus": "Uṇādi",
+    "identifier": "Pañcapādī 3.38",
+    "text": "अजिवृरीभ्यो निच्च",
+    "source": "https://avg-sanskrit.org/texts/उणादिप्रकरणम्/",
+    "status": "Independent electronic witness; णु; वेणुः example"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "identifier": "1.100.19",
+    "text": "अपरिह्वृताः सनुयाम वाजम्",
+    "source": "https://vmlt.in/rigveda/01/100/19",
+    "status": "Saṃhitā occurrence confirmed; plural attestation only"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "identifier": "9.2.10",
+    "text": "गोषा इन्दो नृषा असि; गोऽसाः / नृऽसाः",
+    "source": "https://vmlt.in/rigveda/09/002",
+    "status": "Saṃhitā and Padapāṭha compared; occurrence not derivation"
+  },
+  {
+    "corpus": "Mahābhāṣya",
+    "identifier": "8.3.108",
+    "text": "पूर्वपदादित्येव सिद्धम्",
+    "source": "https://ashtadhyayi.github.io/sutra-details/?sutra=8.3.108",
+    "status": "Aligned electronic commentary; competing restrictions, not full āhnika audit"
+  },
+  {
+    "corpus": "Dhātupāṭha",
+    "identifier": "6.1.214 commentary citations",
+    "text": "ईड स्तुतौ; वदि अभिवादनस्तुत्योः; वृङ् सम्भक्तौ; शंस स्तुतौ; दुह प्रपूरणे",
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.214.htm",
+    "status": "Nyāsa-reported historical IDs 1667,11,1509,728,1014; not independently authenticated this run"
+  }
+]

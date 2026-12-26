@@ -1,0 +1,41 @@
+[
+  {
+    "type": "Mahābhāṣya",
+    "rule": "1.1.6",
+    "source": "https://ashtadhyayi.com/bhashya/4",
+    "finding": "Vedic strengthening objection; rule necessity challenged; no canonical change"
+  },
+  {
+    "type": "Vārttika / Mahābhāṣya",
+    "rule": "4.1.6",
+    "source": "https://ashtadhyayi.com/sutraani/4/1/6?expand=sutra-commentary-sudha-region&scroll=sutra-commentary-sudha-region",
+    "items": [
+      {
+        "id": 5127,
+        "text": "धातोरुगितः प्रतिषेधः",
+        "role": "पूर्वपक्ष"
+      },
+      {
+        "id": 5128,
+        "text": "अञ्ञ्चतेश्चोपसंख्यानम्",
+        "role": "पूर्वपक्ष"
+      },
+      {
+        "id": 5129,
+        "text": "उगित्यञ्ञ्चतिग्रहणात्सिद्धमधातोः",
+        "role": "सिद्धान्त"
+      }
+    ]
+  },
+  {
+    "type": "Ṛgveda",
+    "rule": "8.1.6",
+    "source": "https://theaum.org/pages/hinduism/books/text/vedas/rigveda_translated/10/rigveda_10_191",
+    "locator": "10.191.1",
+    "finding": "सं-समिद् युवसे वृषन् (spacing normalized); attestation only"
+  },
+  {
+    "type": "other supporting corpora",
+    "finding": "Prior evidence retained; no fresh independent Dhātupāṭha, Gaṇapāṭha, Māheśvara or Uṇādi collation; no global uniqueness increase claimed"
+  }
+]

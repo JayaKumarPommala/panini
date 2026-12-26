@@ -1,0 +1,35 @@
+{
+  "scope": "Local reexamination only; no globally unique supporting coverage increase",
+  "Mahābhāṣya": {
+    "1.2.6": "https://www.ashtadhyayi.com/bhashya/10?scroll=bhashya-12029",
+    "2.3.13": "https://sanskritvidya.com/hi/panini/2/3/13",
+    "6.3.21": "https://sanskritvidya.com/hi/panini/6/3/21",
+    "8.2.8": "https://sanskritvidya.com/hi/panini/8/2/8"
+  },
+  "Vārttikas": {
+    "2.3.13": "1485 purpose; other extensions reported in Kāśikā",
+    "6.3.21": "6409–6413 separate five supplementary propositions; ordered triples, patronymic and related forms, devānāṃpriya, dog-name series, divodāsa",
+    "8.2.8": "न ङिसंबुद्ध्योरनुत्तरपदे; वा नपुंसकानाम्; first is debated",
+    "1.2.6": "Four-root supplementary proposition in Kāśikā; not independently checked"
+  },
+  "Vedic": {
+    "RV 6.16.14": "ईधे — https://sanskritvidya.com/hi/rigveda/6/16/14",
+    "RV 6.16.15": "सम् । ईधे — https://sanskritvidya.com/hi/rigveda/6/16/15"
+  },
+  "Gaṇapāṭha": {
+    "source": "https://sanskritvidya.com/library/ganapatha/9",
+    "Kāśikā_count": 20,
+    "separate_display": "25 whitespace-delimited candidate entries; punctuation in पण्!डित unresolved",
+    "Kāśikā_display": "भृश शीघ्र मन्द चपल पण्डित उत्सुक उन्मनस् अभिमनस् सुमनस् दुर्मनस् रहस् रेहस् शश्वत् बृहत् वेहत् नृषत् शुधि अधर ओजस् वर्चस्",
+    "separate_display_raw": "भृश शीघ्र चपल मन्द पण्!डित उत्सुक सुमनस् दुर्मनस् अभिमनस् उन्मनस् रहस् रोहत् रेहत् संश्चत् तृपत् शश्वत् भ्रमत् वेहत् शुचिस् शुचिवर्चस् अण्डर वर्चस् ओजस् सुरशस् अरजस्",
+    "status": "No canonical union; see 3.1.12 record"
+  },
+  "Dhātupāṭha": {
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html?lang=sa",
+    "7.11": "ञिऽइ॒न्धीँ दीप्तौ॑",
+    "1.1": "भू सत्तायाम्; unaccented index https://sanskritdocuments.org/doc_z_misc_major_works/dhatupathaindex.html"
+  },
+  "Māheśvara": "Prior evidence retained; no fresh full collation",
+  "Uṇādi": "Prior evidence retained",
+  "R1–R4": "No standalone files identified; inherited evidence preserved, not independently verified"
+}

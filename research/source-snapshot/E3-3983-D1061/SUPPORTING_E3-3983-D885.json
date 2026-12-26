@@ -1,0 +1,51 @@
+{
+  "scope": "Local supporting evidence only; no globally unique increase claimed",
+  "Kāśikā": "8 local passages",
+  "Nyāsa": "7 local bodies; 8.2.6 missing in primary display",
+  "Mahābhāṣya": {
+    "3.1.10": {
+      "url": "https://sa.wikisource.org/wiki/महाभाष्यम्/तृतीयोऽध्यायः/प्रथमः_पादः",
+      "text": "अधिकरणाच्च",
+      "number": "1737 in electronic display; supplementary proposal"
+    },
+    "8.2.6": {
+      "url": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/8/02/",
+      "lines": "167–178, 200",
+      "text": "स्वरित-ग्रहणं शक्यमकर्त्तुम्",
+      "status": "Debate of explicit svarita vs inference and bahiraṅga invisibility; not reconciled"
+    }
+  },
+  "Gaṇapāṭha": {
+    "Parpādi": {
+      "sources": [
+        "https://sanskritvidya.com/library/ganapatha/8",
+        "https://advocatetanmoy.com/panini-astadhyayi-gana-patha/",
+        "https://ashtadhyayi.github.io/sutra-details/?sutra=4.4.10"
+      ],
+      "eight_base_display": "पर्प अश्व अश्वत्थ रथ जाल न्यास व्याल पाद",
+      "longer_display": "पर्प। अश्व। अश्वत्थ। रथ। जाल। न्यास। व्याल। पाद। पञ्च। पदिक।",
+      "Nyāsa": "पादः पच्च",
+      "Padamañjarī": "पादः पत्",
+      "status": "Separate enumeration from internal instruction and resultant example; unresolved"
+    }
+  },
+  "Dhātupāṭha": {
+    "url": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html?lang=sa",
+    "1.940": "ऽरञ्जोऽम॑न्ताश्च [मित्]",
+    "1.1154": "र॒ञ्जँ॑ रा॒गे",
+    "4.63": "र॒ञ्जँ॑ रा॒गे",
+    "status": "3 entries revisited; 1.940 group proposition not a new root"
+  },
+  "Amarakośa": {
+    "url": "https://sanskritdocuments.org/doc_z_misc_major_works/amarfin2.html",
+    "locator": "2.5.764–765 (continuous numbering in display)",
+    "status": "बृहतिका as covering/upper garment corroborated"
+  },
+  "Vārttika": {
+    "3.1.10": "अधिकरणाच्च independently located",
+    "4.4.10": "पद्भाव इके चरतावुपसंख्यानम् commentary-reported",
+    "6.3.18": "Water-related retention reported by Kāśikā, exact Sanskrit corrupt; not independently authenticated"
+  },
+  "Māheśvara Sūtras": "Prior evidence preserved, no fresh collation",
+  "Uṇādi": "Prior evidence preserved; local reference only"
+}

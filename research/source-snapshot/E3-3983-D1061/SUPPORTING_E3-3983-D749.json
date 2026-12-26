@@ -1,0 +1,42 @@
+{
+  "Mahābhāṣya": {
+    "6.3.1": {
+      "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/6/03/",
+      "excerpt": "अलुगधिकारः प्रागानङः । उत्तरपदाधिकारः प्राग्-अङ्गाधिकारात्",
+      "varttika_6383": "उत्तर-पदाधिकारस्य प्रयोजनं स्तोकादिभ्यो ऽलुगानङिको-ह्रस्वनलोपाः",
+      "status": "Local electronic passage, independent from Nyāsa; no manuscript audit"
+    }
+  },
+  "Nyāsa": {
+    "3.1.1": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/nyAsaH/01/"
+  },
+  "Padamañjarī": {
+    "6.3.1": "https://sa.wikisource.org/wiki/काशिका_(पदमञ्जरीव्याख्यासहिता)/षष्ठोऽध्यायः/तृतीयः_पादः"
+  },
+  "Māheśvara": {
+    "source": "https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/1/1.3.3.htm",
+    "units_rechecked": [
+      "अइउण्",
+      "ऋऌक्",
+      "एओङ्",
+      "ऐऔच्"
+    ],
+    "note": "Kāśikā electronic spelling ऐउण् flagged, standard अइउण् from inherited witness; no fresh full collation"
+  },
+  "supplementary_reported": [
+    {
+      "id": "7.3.1",
+      "text": "वहीनरस्येद्वचनं कर्तव्यम्",
+      "alternative": "विहीनर",
+      "status": "Kāśikā reported only"
+    },
+    {
+      "id": "8.1.1",
+      "text": "पूर्वत्र असिद्धीयम् अद्विर्वचने",
+      "status": "Kāśikā reported, alternate explanation present"
+    }
+  ],
+  "Dhatupatha": "No fresh independent entries",
+  "Ganapatha": "No fresh independent entries",
+  "Uṇādi": "No fresh independent entries"
+}

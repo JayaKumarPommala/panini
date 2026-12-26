@@ -1,0 +1,45 @@
+{
+  "checkpoint": "E3-3983-D829",
+  "Mahābhāṣya": [
+    {
+      "rule": "1.3.2",
+      "source": "https://ashtadhyayi.com/bhashya/13",
+      "finding": "Upadeśa versus uddeśa."
+    },
+    {
+      "rule": "8.2.2",
+      "source": "https://ashtadhyayi.com/bhashya/80?scroll=bhashya-82017",
+      "finding": "Both sup target and sup context."
+    }
+  ],
+  "Vārttika": [
+    {
+      "rule": "6.3.11",
+      "id": "6406 (display numbering)",
+      "text": "गुरावन्ताच्चेति वक्तव्यम्",
+      "source": "https://ashtadhyayi.com/sutraani/6/3/11"
+    },
+    {
+      "rule": "7.4.3",
+      "text": "काण्यादीनां च",
+      "status": "Kāśikā-reported supplementary proposition; independent attribution not checked"
+    },
+    {
+      "rule": "2.3.3",
+      "text": "सुपां सुपो भवन्ति",
+      "status": "Nyāsa-cited proposition 818; independent attribution not checked"
+    }
+  ],
+  "Vedic": [
+    {
+      "id": "RV 5.48.1",
+      "source": "https://rigveda.sanatana.in/describe/rikMandala/005.048.001",
+      "samhita": "अभ्र आँ अपो",
+      "padapatha": "अभ्रे । आ । अपः",
+      "finding": "Nasalization in ordinary transmitted utterance, not instructional marker; separate from Sūtrapāṭha."
+    }
+  ],
+  "Dhātupāṭha": "7.4.3 commentary-reported root readings only; independent fresh root-list collation not completed.",
+  "Māheśvara/Gaṇapāṭha/Uṇādi": "Inherited files retained unchanged; no fresh direct collation.",
+  "global_novelty": "No globally unique supporting corpus coverage increase asserted."
+}

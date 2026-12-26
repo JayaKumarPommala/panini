@@ -1,0 +1,79 @@
+[
+  {
+    "corpus": "Dhātupāṭha",
+    "identifier": "6.8",
+    "text": "जुषीँ॒ प्रीतिसेव॒नयोः॑",
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html?lang=sa",
+    "status": "Independent accented index; Nyāsa cites serial 1288; no numbering equivalence beyond lexical match"
+  },
+  {
+    "corpus": "Dhātupāṭha",
+    "identifier": "1.1080",
+    "text": "ह्वृ कौटिल्ये",
+    "source": "https://sanskritvidya.com/dhatu/hvr",
+    "status": "Secondary lexical index confirms root and meaning; accent not independently checked; Nyāsa 931 separate"
+  },
+  {
+    "corpus": "Gaṇapāṭha",
+    "identifier": "167 — उद्गात्रादि",
+    "text": "उद्गातृ । उन्नेतृ । प्रतिहर्तृ । प्रशस्तृ । होतृ । पोतृ । हर्तृ । रथगणक । पक्षिगणक । सुष्ठु । दुष्ठु । अध्वर्यु । वधू । सुभग । मन्त्रे",
+    "source": "https://www.ashtadhyayi.com/ganapath?highlight=%E0%A4%86%E0%A4%B2&scroll=ganapath-62&search=",
+    "status": "Additional display; mantra qualifier; variant membership unresolved"
+  },
+  {
+    "corpus": "Gaṇapāṭha",
+    "identifier": "उद्गात्रादयः",
+    "text": "प्रशास्तृ; पत्तिगणक",
+    "source": "https://sanskritvidya.com/library/ganapatha/2",
+    "status": "Additional witness differs from ashtadhyayi group; not harmonized"
+  },
+  {
+    "corpus": "Uṇādi",
+    "identifier": "Pañcapādī 1.136",
+    "text": "युष्यसिभ्यां मदिक्",
+    "source": "https://www.ashtadhyayi.com/unaadi?highlight=%E0%A4%AA%E0%A4%BE%E0%A4%A8%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0&scroll=unaadi-3117&search=",
+    "status": "Independent lemma display; no automatic equivalence with Daśapādī numbering"
+  },
+  {
+    "corpus": "Uṇādikośa",
+    "identifier": "1.139",
+    "text": "युष्यसिभ्यां मदिक्",
+    "source": "https://sa.wikisource.org/wiki/उणादिकोशः/प्रथमपादः-१",
+    "status": "Alternate enumeration"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "identifier": "1.164.48",
+    "text": "अ॒र्पि॒ताः",
+    "source": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.१६४",
+    "status": "Independent accented Padapāṭha; final udātta supports alternative interpretation of 6.1.210"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "identifier": "4.31.3",
+    "text": "अभी षु / अभि । सु",
+    "source": "https://vedshala.org/hi/rigveda/4/31/3?b=sayana-rv",
+    "status": "Independent Saṃhitā and Padapāṭha display; occurrence verified"
+  },
+  {
+    "corpus": "Supplementary proposition",
+    "identifier": "3.3.40",
+    "text": "उच्चयस्य प्रतिषेधो वक्तव्यः",
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.40.htm",
+    "status": "Kāśikā-reported; attribution not independently authenticated"
+  },
+  {
+    "corpus": "Supplementary proposition",
+    "identifier": "4.2.33 / 4.1.86",
+    "text": "अग्निकलिभ्यां ढक् वक्तव्यः",
+    "source": "https://sanskritvidya.com/hi/panini/4/1/86",
+    "status": "Kaumudī-reported and Kāśikā corroboration; specific Mahābhāṣya attribution not independently established"
+  },
+  {
+    "corpus": "Later commentary",
+    "identifier": "6.1.210",
+    "text": "एतत्सूत्रं शक्यमकर्तुम्",
+    "source": "https://ashtadhyayi.com/sutraani/6/1/210",
+    "status": "Siddhāntakaumudī alternative; do not merge with sūtrapāṭha"
+  }
+]

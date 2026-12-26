@@ -1,0 +1,36 @@
+{
+  "scope": "Local supporting corpus; no unique cumulative coverage increase",
+  "Mahābhāṣya": {
+    "rule": "1.4.109",
+    "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/mahAbhAShyam/",
+    "finding": "equal proximity in druta, madhyama, vilambita; duration differs; indexed Sanskrit excerpt; full local discussion not exhausted"
+  },
+  "Dhātupāṭha": {
+    "id": "10.432",
+    "text": "कूटँ परिता॒पे । परिदाह॒ इत्य॒न्ये",
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html",
+    "note": "Nyāsa serial 1890 differs; 10.225 is different meaning"
+  },
+  "Gaṇapāṭha": {
+    "rule": "5.1.133",
+    "source": [
+      "https://www.ashtadhyayi.com/ganapath?highlight=%E0%A4%A4%E0%A5%81&scroll=ganapath-39&search=",
+      "https://sa.wikisource.org/wiki/अष्टाध्यायी-गणपाठः"
+    ],
+    "variants": "Kāśikā/Wikisource: वैश्वदेव ग्रामखण्ड शतपत्र कुशल; ashtadhyayi group display: विश्वदेव ग्रामषण्ड शतपुत्र, additional कुपुत्र ग्रामकुलाल ग्रामड सुकुमार बहुल अवश्यपुत्र सारपुत्र; no merged canon"
+  },
+  "Vārttikas": [
+    {
+      "rule": "4.2.37",
+      "text": "गुणादिभ्यो ग्रामज् वक्तव्यः",
+      "status": "Kāśikā-reported only"
+    },
+    {
+      "rule": "6.2.2",
+      "text": "अव्यये नञ्कुनिपातानाम्",
+      "status": "Kāśikā-reported only"
+    }
+  ],
+  "Māheśvara": "Previous evidence preserved; no fresh full collation",
+  "Uṇādi": "6.2.2 commentary reports several derivations; independent source not checked"
+}

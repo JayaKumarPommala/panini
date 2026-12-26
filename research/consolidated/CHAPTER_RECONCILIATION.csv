@@ -1,0 +1,9 @@
+﻿chapter,total,E3,native_bounded,reference_only,native_and_reference,deeper_records,reference_only_with_deeper,reference_only_without_deeper,text_differences
+1,351,351,212,139,13,127,31,108,22
+2,268,268,181,87,0,127,54,33,61
+3,631,631,263,368,0,125,78,290,59
+4,635,635,300,335,0,125,70,265,99
+5,555,555,245,310,0,125,45,265,84
+6,736,736,426,310,11,182,65,245,74
+7,438,438,113,325,17,125,90,235,40
+8,369,369,204,165,8,125,53,112,41

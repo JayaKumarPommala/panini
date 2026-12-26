@@ -1,0 +1,51 @@
+{
+  "matched_ids": 3983,
+  "E3_records": 3983,
+  "deep": 1061,
+  "mapping": {
+    "native": 1895,
+    "both": 49,
+    "reference": 2039
+  },
+  "deep_by_mapping": {
+    "native": 559,
+    "both": 16,
+    "reference": 486
+  },
+  "text_alignment": {
+    "exact": 3502,
+    "different_after_NFC_whitespace": 480,
+    "NFC_whitespace_only": 1
+  },
+  "text_diff_with_existing_collation_notes": 138,
+  "text_diff_by_mapping": {
+    "native": 285,
+    "reference": 191,
+    "both": 4
+  },
+  "earlier_archive_checks": [
+    {
+      "archive": "panini-E3-3781-delta.zip",
+      "detailed_records": 72,
+      "missing_in_latest": 0,
+      "identical_in_latest": 72,
+      "archive_crc_ok": true
+    },
+    {
+      "archive": "panini-E3-3983-increment-only.zip",
+      "detailed_records": 725,
+      "missing_in_latest": 0,
+      "identical_in_latest": 725,
+      "archive_crc_ok": true
+    }
+  ],
+  "archived_checkpoint_index_count": 116,
+  "native_tests": {
+    "discovered": 205,
+    "passed": 194,
+    "skipped": 11,
+    "failures": 0
+  },
+  "research_archive_sha256": "7672f21c956dc64386e570240365ab819778ddd82c36066c3b7ec17f3385edd0",
+  "engine_commit": "d16ab03cd43efc7395c4d4afb0d0dceadaba53ce"
+}

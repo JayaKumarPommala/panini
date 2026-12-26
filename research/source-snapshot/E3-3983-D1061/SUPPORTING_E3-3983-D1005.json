@@ -1,0 +1,32 @@
+{
+  "checkpoint": "E3-3983-D1005",
+  "new_local_evidence": [
+    {
+      "corpus": "Ṛgveda",
+      "id": "4.58.5",
+      "samhita": "रि॒पुणा॒ नाव॒चक्षे॑",
+      "padapatha": "रि॒पुणा॑ । न । अ॒व॒ऽचक्षे॑ ।",
+      "sources": [
+        "https://rigveda.sanatana.in/describe/rikMandala/4.58.5",
+        "https://indike.org/pramana/in.veda.samhita.rg%21padapatha.4.58.5"
+      ],
+      "status": "Electronic attestation of form; manuscript and complete interpretation audit pending"
+    },
+    {
+      "corpus": "Dhātupāṭha",
+      "id": "2.7",
+      "original": "च॒क्षिँ॒ङ् व्य॑क्तायां वा॒चि",
+      "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_svara.html",
+      "locator": 1317,
+      "status": "Accented entry revisited"
+    },
+    {
+      "corpus": "Supplementary proposition reported by Kāśikā",
+      "id": "4.4.20",
+      "original": "भावप्रत्ययान्तादिमब्वक्तव्यः",
+      "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.4.20.htm",
+      "status": "Not independently located in Mahābhāṣya; separate from original"
+    }
+  ],
+  "prior_supporting_corpora": "Preserved without promotion; Māheśvara, Gaṇa, Dhātu, Vārttika, Mahābhāṣya, Uṇādi inherited. No unique corpus coverage increment claimed."
+}

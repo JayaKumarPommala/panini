@@ -1,0 +1,82 @@
+{
+  "scope": "Local reexamination; no globally unique increase claimed",
+  "Mahabhasya": [
+    {
+      "id": "1.2.10",
+      "url": "https://www.ashtadhyayi.com/bhashya/10?scroll=bhashya-12029",
+      "note": "Alternative formulations challenged by yaj and dambh; original wording retained."
+    },
+    {
+      "id": "6.3.26",
+      "url": "https://sa.wikisource.org/wiki/महाभाष्यम्/षष्ठोऽध्यायः/तृतीयः_पादः",
+      "number": 6418,
+      "text": "देवताद्वन्द्व उभयत्र वायोः प्रतिषेधः",
+      "status": "Direct numbered proposition located; both member positions."
+    }
+  ],
+  "Ganapatha": {
+    "id": "3.1.18",
+    "group": 34,
+    "kasika": [
+      "सुख",
+      "दुःख",
+      "तृप्त",
+      "गहन",
+      "कृच्छ्र",
+      "अस्र",
+      "अलीक",
+      "प्रतीप",
+      "करुण",
+      "कृपण",
+      "सोढ"
+    ],
+    "ashtadhyayi_display": [
+      "सुख",
+      "दुःख",
+      "तृप्त",
+      "कृच्छ्र",
+      "अस्र",
+      "आस्र",
+      "अलोक",
+      "प्रतीप",
+      "करुण",
+      "कृपण",
+      "सो"
+    ],
+    "sanskritvidya": [
+      "सुख",
+      "दुःख",
+      "तृप्त",
+      "कृच्छ्र",
+      "अस्र",
+      "आस्र",
+      "अलीक",
+      "प्रतीप",
+      "करुण",
+      "कृपण",
+      "सोढ"
+    ],
+    "urls": [
+      "https://ashtadhyayi.com/ganapath",
+      "https://sanskritvidya.com/hi/library/ganapatha/15",
+      "https://jainqq.org/explore/002377/443"
+    ],
+    "status": "Electronic enumerations differ; printed page OCR not independently authenticated; no union."
+  },
+  "Veda": [
+    {
+      "ref": "Ṛgveda 7.35.1",
+      "forms": [
+        "इन्द्रावरुणा",
+        "इन्द्रासोमा"
+      ],
+      "url": "https://rigveda.sanatana.in/describe/rikMandala/007.035.001",
+      "status": "Saṃhitā and Padapāṭha located; not exact classical inflected examples."
+    }
+  ],
+  "Maheshvara": "ik, hal, jhal consulted as class concepts; no new independent full witness collation",
+  "Dhatupatha": "Nyāsa quotes budh and discusses roots; independent accented entry verification not performed this run",
+  "Unadi": "Inherited evidence retained",
+  "Varttika": "6418 directly located; 5.2.11 extensions commentary only",
+  "Padamanjari": "1.2.10 and 8.2.14 local corroboration"
+}

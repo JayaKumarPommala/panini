@@ -1,0 +1,37 @@
+[
+  {
+    "corpus": "Mahābhāṣya / Vārttika",
+    "id": "1499 (2.3.23)",
+    "original": "निमित्तकारणहेतुषु सर्वासां प्रायदर्शनम्",
+    "source": "https://ashtadhyayi.com/bhashya/25",
+    "status": "Direct local electronic passage; alternate heading निमित्तपर्यायप्रयोगे in akshara display; no independent edition audit"
+  },
+  {
+    "corpus": "Vārttika reported by Nyāsa",
+    "id": "813 (3.1.20)",
+    "original": "णाविष्ठवत् कार्यम् प्रातिपदिकस्य",
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.20.htm",
+    "status": "Commentary report, independent Bhāṣya location pending"
+  },
+  {
+    "corpus": "Kāśikā / supplementary",
+    "id": "5.2.12",
+    "original": "पूर्वपदे सुपोऽलुग् वक्तव्यः",
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.12.htm",
+    "status": "Competing accusative/locative analyses; Padamañjarī cross-checked"
+  },
+  {
+    "corpus": "Kāśikā / supplementary",
+    "id": "8.4.10",
+    "original": "वाप्रकरणे गिरिनद्यादीनाम् उपसङ्ख्यानम्",
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.10.htm",
+    "status": "Commentary report, not independently numbered"
+  },
+  {
+    "corpus": "Dhātupāṭha",
+    "id": "935,936 (Nyāsa numbering)",
+    "original": "सृ गतौ; ऋ गतिप्रापणयोः",
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.16.htm",
+    "status": "Commentary-reported only; no new independent root positions counted"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "scope": "Local supporting evidence only; no new globally unique coverage claimed",
+  "Mahābhāṣya": [
+    {
+      "rule": "1.3.4",
+      "source": "https://ashtadhyayi.com/bhashya/13",
+      "excerpt": "विभक्तौ तवर्गप्रतिषेधोऽतद्धिते",
+      "status": "Vārttika and response independently examined; alternative restriction justified by diagnostic 5.3.24"
+    },
+    {
+      "rule": "2.3.7",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/द्वितीयोऽध्यायः/तृतीयः_पादः",
+      "excerpt": "क्रियामध्यं चेत्कारकमध्यमपि भवति",
+      "status": "Local response to proposed explicit action interval"
+    }
+  ],
+  "Vārttikas": [
+    {
+      "rule": "1.3.4",
+      "text": "विभक्तौ तवर्गप्रतिषेधोऽतद्धिते",
+      "source": "https://ashtadhyayi.com/bhashya/13",
+      "status": "Separate from Sūtra; response also examined"
+    }
+  ],
+  "Dhātupāṭha": [
+    {
+      "id": "2.61",
+      "text": "मृजूँ (मृजूँष्) शुद्धौ॑",
+      "source": "https://thevyasa.in/dhatupatha/",
+      "status": "Local accented witness; Nyāsa cites global 1066, numbering not reconciled; duplicate display at Sanskrit Documents from same encoding"
+    }
+  ],
+  "Māheśvara": "Prior evidence retained; no fresh collation",
+  "Gaṇapāṭha": "Prior evidence retained; no fresh independent enumeration",
+  "Uṇādi": "Prior evidence retained"
+}

@@ -1,0 +1,46 @@
+{
+  "Mahabhasya": [
+    {
+      "id": "1.1.5",
+      "url": "https://www.ashtadhyayi.com/bhashya/4?scroll=bhashya-11006",
+      "finding": "Causally qualified prohibition; upadhā discussion."
+    },
+    {
+      "id": "3.1.5",
+      "url": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/3/01/",
+      "finding": "1714 गुपादिष्वनुबन्धकरणमात्मनेपदार्थम्; subsequent discussion distinguishes san from ṇic family."
+    },
+    {
+      "id": "6.3.5",
+      "url": "https://ashtadhyayi.com/bhashya/65",
+      "finding": "6395 आत्मनश्च पूरणे; 6396 अन्यार्थे च; both separate from original, 6395 overlaps next sūtra wording."
+    },
+    {
+      "id": "8.1.5",
+      "url": "https://ashtadhyayi.com/bhashya/78",
+      "finding": "परेरसमासे; परेर्वर्जने वावचनम्; debate on locus of exclusion."
+    }
+  ],
+  "Dhatupatha": [
+    {
+      "id": "1.1125",
+      "text": "गुपँ॒ गोप॑ने",
+      "url": "https://thevyasa.in/dhatupatha/"
+    },
+    {
+      "id": "1.1126",
+      "text": "तिजँ॒ नि॒शाने॑",
+      "url": "https://thevyasa.in/dhatupatha/"
+    },
+    {
+      "id": "1.1148",
+      "text": "कितँ निवा॒से रो॑गापनय॒ने च॑",
+      "url": "https://thevyasa.in/dhatupatha/",
+      "note": "Kāśikā gloss निवासे; marker/accent differences require further reconciliation with Bhāṣya discussion."
+    }
+  ],
+  "Ganapatha": "Prior evidence retained",
+  "Mahesvara": "Prior evidence retained",
+  "Unadi": "Prior evidence retained",
+  "supporting_unique_increase": 0
+}

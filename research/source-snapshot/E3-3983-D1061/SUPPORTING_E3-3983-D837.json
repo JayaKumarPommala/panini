@@ -1,0 +1,55 @@
+{
+  "scope": "Local supporting evidence; no globally unique increase claimed",
+  "Dhātupāṭha": {
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html",
+    "entries": [
+      "पा॒ पाने॑ 1.1074",
+      "पा॒ रक्ष॑णे 2.51"
+    ],
+    "note": "Nyāsa alternative serial 925; विज् entry referred by Kāśikā, exact accented HTML lookup failed."
+  },
+  "Gaṇapāṭha": {
+    "sources": [
+      "https://sanskritvidya.com/hi/library/ganapatha/6",
+      "https://ashtadhyayi.com/ganapath"
+    ],
+    "dvyadi": [
+      "द्वि",
+      "युष्मद्",
+      "अस्मद्",
+      "भवतु",
+      "किम्"
+    ],
+    "note": "Kim included in excluded subgroup; explicit restoration in 5.3.2."
+  },
+  "Mahābhāṣya": {
+    "source": "https://sanskritvidya.com/hi/library/mahabhasya/34",
+    "rule": "8.4.2",
+    "propositions": [
+      "नुम्व्यवाये णत्वे अनुस्वाराभावे प्रतिषेधः",
+      "अनागमे च णत्वम्"
+    ],
+    "note": "Objections and alternative interpretation; not additional original sūtras."
+  },
+  "Māheśvara": {
+    "source": "https://sa.wikisource.org/wiki/अष्टाध्यायी_हिन्दी_व्याख्या_सहितम्/माहेश्वर_सूत्राणि",
+    "rechecked": 14,
+    "aṭ": [
+      "अ",
+      "इ",
+      "उ",
+      "ऋ",
+      "ऌ",
+      "ए",
+      "ओ",
+      "ऐ",
+      "औ",
+      "ह्",
+      "य्",
+      "व्",
+      "र्"
+    ],
+    "note": "Base sequence prior to terminal ट्; savarṇa expansion and ayogavāha interpretive questions separate."
+  },
+  "Uṇādi": "No new examination"
+}

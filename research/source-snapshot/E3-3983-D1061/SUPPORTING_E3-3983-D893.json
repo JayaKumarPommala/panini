@@ -1,0 +1,36 @@
+{
+  "scope": "New local supporting evidence only; no global supporting coverage increase claimed",
+  "Mahābhāṣya": {
+    "3.1.11": {
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/तृतीयोऽध्यायः/प्रथमः_पादः",
+      "propositions": [
+        "1738 सलोपो वा",
+        "1739 ओजसोप्सरसोर्नित्यम्",
+        "1740 आचारेऽवगल्भक्लीबहोडेभ्यः क्विब्वा"
+      ],
+      "alternative": "apsaras-only obligatory deletion; Vedic ojas explained separately"
+    },
+    "5.3.5": {
+      "source": "https://sanskritvidya.com/hi/panini/5/3/5",
+      "propositions": [
+        "5802 एतद इति योगविभागः",
+        "5803 एतदश्च थम उपसंख्यानम्"
+      ],
+      "finding": "causal precedence of replacement, designation, deletion"
+    }
+  },
+  "Vedic": {
+    "RV 2.12.11": {
+      "source": "https://vedshala.org/hi/rigveda/2/12/11?b=",
+      "samhita": "ओजायमानं यो अहिं जघान",
+      "padapatha": "ओजायमानम् । यः । अहिम् । जघान"
+    }
+  },
+  "Padamañjarī": {
+    "3.1.11": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/padamanjarI/02/"
+  },
+  "Dhātupāṭha": "7.4.9 commentary-reported दीङ्/देङ् and दय entries; independent numbered alignment not recovered",
+  "Māheśvara Sūtras": "Inherited evidence only",
+  "Gaṇapāṭha": "Inherited; dvārādi and pacādi cited locally, not freshly collated",
+  "Uṇādi": "Inherited only"
+}

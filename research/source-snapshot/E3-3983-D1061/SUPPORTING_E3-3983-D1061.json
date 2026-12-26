@@ -1,0 +1,39 @@
+{
+  "Vedic": [
+    {
+      "id": "RV 4.49.4",
+      "form": "अस्मे इति",
+      "url": "https://vedshala.org/hi/rigveda/4/49/4",
+      "status": "Saṃhitā and Padapāṭha examined"
+    },
+    {
+      "id": "RV 8.68.19",
+      "form": "युष्मे इति",
+      "url": "https://vedshala.org/hi/rigveda/8/68",
+      "status": "Nyāsa cites 8.69.19; numbering discrepancy unresolved"
+    }
+  ],
+  "Dhātupāṭha": [
+    {
+      "id": "śvi, Nyāsa serial 1010",
+      "form": "टुओश्वि गति,वृद्ध्योः",
+      "url": "https://sanskrit.uohyd.ac.in/scl/dhaatupaatha/files/kRi684.html",
+      "status": "Root and sense examined; serial unaligned"
+    }
+  ],
+  "Mahābhāṣya": [
+    {
+      "id": "8.1.12.1–2",
+      "url": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/8/01/",
+      "status": "Quality-word restriction and आनुपूर्व्ये supplementary proposition examined"
+    }
+  ],
+  "Vārttika": [
+    {
+      "id": "8.1.12.2",
+      "text": "आनुपूर्व्ये द्वे भवतः",
+      "status": "Supplement, not original sūtra"
+    }
+  ],
+  "other": "Māheśvara, Gaṇapāṭha and Uṇādi inherited; no fresh independent collation. No unique global increment asserted."
+}

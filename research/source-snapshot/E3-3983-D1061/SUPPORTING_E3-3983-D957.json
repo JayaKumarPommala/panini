@@ -1,0 +1,50 @@
+{
+  "scope": "Local evidence only, no global unique coverage increase",
+  "Mahabhashya": [
+    {
+      "rule": "1.1.9",
+      "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/mahAbhAShyam/",
+      "finding": "Relational designation and supplementary ṛ/ḷ debate"
+    },
+    {
+      "rule": "2.3.18",
+      "source": "https://akshara.ru/sutraani/2/3/18",
+      "varttika": "1492 तृतीयाविधाने प्रकृत्यादिभ्य उपसंख्यानम्"
+    },
+    {
+      "rule": "4.4.17",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/चतुर्थोऽध्यायः/चतुर्थः_पादः",
+      "varttika": "5561 वीवधाच्चेति वक्तव्यम्"
+    }
+  ],
+  "Vedic": [
+    {
+      "ref": "MS 1.6.4",
+      "text": "agniṃ vai devā vibhājaṃ nāśaknuvan",
+      "source": "https://druvx13.github.io/GRETIL-mirror/gretil/1_sanskr/1_veda/1_sam/maitrs_pu.htm"
+    },
+    {
+      "ref": "MS 1.6.5",
+      "text": "ulbam apalumpaṃ nāśaknot",
+      "source": "https://druvx13.github.io/GRETIL-mirror/gretil/1_sanskr/1_veda/1_sam/maitrs_pu.htm",
+      "locator": "831"
+    }
+  ],
+  "Dhatupatha": {
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html",
+    "entries": {
+      "5.17": "श॒कॢँ शक्तौ॑",
+      "1.1153": "भ॒जँ॑ से॒वाया॑म्",
+      "6.167": "लु॒पॢँ॑ छेद॑ने"
+    },
+    "note": "Nyāsa 1431 corresponds by gloss to 6.167; numeric alignment not independently audited"
+  },
+  "Shiksha": {
+    "source": "https://ashtadhyayi.com/shiksha_vriddha",
+    "ref": "Vṛddhapāṭha 1.2–1.23",
+    "note": "Multiple place interpretations, not uniform modern phonetic measurements"
+  },
+  "Kashika": "8 local passages",
+  "Nyasa": "6 substantive local passages; 1.1.9 and 6.3.24 heading only in inspected ranges",
+  "Maheshvara_Gana_Unadi": "Prior evidence retained, no fresh unique coverage."
+}

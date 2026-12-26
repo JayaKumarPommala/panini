@@ -1,0 +1,54 @@
+rule,related_rule,relationship,status,source
+1.1.9,1.1.10,cross-class exclusion,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.9.htm
+1.1.9,1.1.69,designation consumer,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.9.htm
+1.1.9,6.1.101,savarṇa lengthening consumer,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.9.htm
+1.1.9,8.4.65,savarṇa deletion consumer,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.9.htm
+1.1.9,1.1.50,nearest substitute,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.9.htm
+2.3.18,2.3.1,scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.18.htm
+2.3.18,1.4.42,instrument definition,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.18.htm
+2.3.18,1.4.54,agent definition,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.18.htm
+2.3.18,2.3.2,object contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.18.htm
+2.3.18,2.3.50,genitive contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.18.htm
+3.4.12,3.4.6,Vedic inheritance,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.12.htm
+3.4.12,3.4.9,semantic inheritance,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.12.htm
+3.4.12,3.1.91,root scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.12.htm
+3.4.12,3.1.93,kṛt designation,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.12.htm
+3.4.12,1.1.5,kit grade inhibition,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.12.htm
+3.4.12,7.2.115,ṇit vṛddhi,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.12.htm
+3.4.12,6.1.193,accent consumer,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.12.htm
+4.4.17,4.4.2,instrumental relation,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.4.17.htm
+4.4.17,4.4.15,conveyance inheritance,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.4.17.htm
+4.4.17,4.4.16,ṣṭhan inheritance,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.4.17.htm
+4.4.17,4.4.1,default ṭhak,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.4.17.htm
+4.4.17,4.1.76,taddhita scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.4.17.htm
+5.3.8,5.3.1,vibhakti classification,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.8.htm
+5.3.8,5.3.2,base scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.8.htm
+5.3.8,5.3.7,tasil inheritance,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.8.htm
+5.3.8,5.4.44,tasi authority,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.8.htm
+5.3.8,5.4.45,tasi authority,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.8.htm
+5.3.8,7.2.102,tyadādi consumer candidate,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.8.htm
+5.3.8,6.1.193,lit accent candidate,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.3.8.htm
+6.3.24,6.3.1,scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.24.htm
+6.3.24,6.3.21,genitive inheritance,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.24.htm
+6.3.24,6.3.23,relationship inheritance and specialization,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.24.htm
+6.3.24,8.3.84,deletion branch obligatory ṣatva,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.24.htm
+6.3.24,8.3.85,retention branch optional ṣatva,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.24.htm
+7.3.15,6.4.1,scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,7.2.114,vṛddhi inheritance,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,7.2.117,first-vowel target,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,7.3.10,right-member scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,7.3.17,diagnostic domain exclusion,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,5.1.77,time scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,5.1.79,time-affix authority,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,5.1.87,downstream contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,5.1.88,downstream contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+7.3.15,4.1.21,feminine contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.15.htm
+8.2.12,8.2.9,matup operation,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,8.2.11,naming authority,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,8.2.7,n-deletion contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,8.4.36,retroflexion prohibition contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,8.4.2,nuṭ branch retroflexion,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,5.4.77,dvandva-specific exception contrast,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,3.1.85,Vedic alternative,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,8.2.15,Vedic alternative,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm
+8.2.12,8.2.1,visibility scope,"Candidate, not audited",https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.12.htm

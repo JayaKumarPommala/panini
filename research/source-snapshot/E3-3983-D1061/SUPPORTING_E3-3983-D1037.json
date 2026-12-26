@@ -1,0 +1,47 @@
+[
+  {
+    "corpus": "Mahābhāṣya",
+    "id": "1.1.12",
+    "original": "अथवा योगविभागः करिष्यते।",
+    "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/1/01/05_1.1.11-1.1.26/",
+    "locator": "661, 1021",
+    "status": "Direct discussion; competing analyses, no new original sūtra"
+  },
+  {
+    "corpus": "Dhātupāṭha",
+    "id": "4.106",
+    "original": "असु क्षेपने",
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha.html",
+    "locator": "1555",
+    "status": "Unaccented HTML reading; normalized क्षेपणे; Nyāsa 1209 separate numbering"
+  },
+  {
+    "corpus": "Dhātupāṭha / Gaṇasūtra",
+    "id": "after 10.457 (Nyāsa 186; elsewhere Vārttika 813)",
+    "original": "प्रातिपदिकाद्धात्वर्थे बहुलमिष्टवच्च",
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha.html",
+    "locator": "2504–2506",
+    "status": "Direct group proposition; variant इष्ठवच्च in Nyāsa; Vārttika 813 direct Mahābhāṣya attribution pending"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "10.71.7",
+    "original": "अक्षण्वन्तः कर्णवन्तः सखायः",
+    "source": "https://rigveda.sanatana.in/describe/rikMandala/010.071.007",
+    "status": "Saṃhitā and Padapāṭha independently located; form not full derivation"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "1.164.4",
+    "original": "अस्थन्वन्तं यदनस्था बिभर्ति",
+    "source": "https://vmlt.in/rigveda/01/164/4",
+    "status": "Saṃhitā and Padapāṭha independently located"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "8.93.34",
+    "original": "ऋभुक्षणमृभुं रयिम्",
+    "source": "https://vedshala.org/rigveda/8/93/34",
+    "status": "Short form attested; not exact Kāśikā phrase ऋभुक्षणमिन्द्रम्"
+  }
+]

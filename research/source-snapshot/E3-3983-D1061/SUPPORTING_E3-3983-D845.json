@@ -1,0 +1,39 @@
+{
+  "scope": "Local supporting evidence only; no globally unique increment",
+  "Mahābhāṣya": {
+    "rule": "1.3.3",
+    "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/1/03/13_1.3.1-1.3.11/",
+    "locator": "1.3.3.1",
+    "excerpt": "सिद्धं तु व्यवसिताऽन्त्यत्वात्",
+    "finding": "Established endpoint rather than all relative endpoints."
+  },
+  "Vārttika_or_supplementary": [
+    {
+      "rule": "5.4.3",
+      "text": "कन्प्रकरणे चञ्चद्बृहतोरुपसङ्ख्यानम्",
+      "variant": "चञ्चद्बृहयोः",
+      "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.3.htm",
+      "status": "Kāśikā reported, independent Mahābhāṣya authentication pending"
+    },
+    {
+      "rule": "8.2.3",
+      "text": "एकादेशस्वरो ऽन्तरङ्गः सिद्धो वक्तव्यः",
+      "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.3.htm",
+      "status": "Kāśikā reported, not original sūtra"
+    }
+  ],
+  "Dhātupāṭha": {
+    "id": "1.1077",
+    "text": "ष्ठा॒ गतिनिवृ॒त्तौ",
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_svara.html"
+  },
+  "Gaṇapāṭha": {
+    "group": "स्थूलादि",
+    "source": "https://jainqq.org/explore/002377/460",
+    "note": "Print OCR compared; इक्षु तिल additional and grouping differences, not accepted canonical reading."
+  },
+  "Māheśvara": {
+    "note": "First four terminal examples and final हल् via Kāśikā; prior full sequence evidence retained; no new independent full collation."
+  },
+  "Uṇādi": "Prior evidence preserved"
+}

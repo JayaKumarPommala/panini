@@ -1,0 +1,19 @@
+{
+  "scope": "Local supporting evidence only; no global coverage increment",
+  "Vedic": {
+    "RV 1.142.6": "प्रयै, Padapāṭha प्रऽयै; Sāyaṇa explicitly cites 3.4.10; sources in record",
+    "TS 1.3.10.2": "रोहिष्यै; actual text inspected",
+    "KS 3.7": "अव्यथिष्यै reported in alternate Kāśikā; direct passage not located"
+  },
+  "Mahābhāṣya": {
+    "7.4.10": "संयोगादेर्गुणविधाने संयोगोपधग्रहणं कृञ्ञर्थम्; independently located in Wikisource and ashtadhyayi.github.io"
+  },
+  "Vārttikas": {
+    "8.4.6": "द्व्यक्षरत्र्यक्षरेभ्य इति वक्तव्यम्; इरिकादिभ्यः प्रतिषेधो वक्तव्यः; commentary reported only; independent Bhāṣya not checked"
+  },
+  "Māheśvara": "Inherited only",
+  "Dhātupāṭha": "Root identities from Kāśikā only; numbered positions not newly checked",
+  "Gaṇapāṭha": "Inherited only",
+  "Uṇādi": "Inherited only",
+  "R1–R4": "Inherited archive retained; no standalone records located previously; not independently validated"
+}

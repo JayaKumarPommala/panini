@@ -1,0 +1,44 @@
+[
+  {
+    "corpus": "Mahābhāṣya",
+    "identifier": "6.1.217 / 2654",
+    "text": "उपोत्तमग्रहणमुत्तरार्थम्",
+    "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/षष्ठोऽध्यायः/प्रथमः_पादः",
+    "status": "Independent text; subsequent 6.1.218 needs technical minimum-length condition"
+  },
+  {
+    "corpus": "Mahābhāṣya",
+    "identifier": "6.1.220–221 / 2657–2658",
+    "text": "आश्रयात्सिद्धत्वं स्यात्",
+    "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/षष्ठोऽध्यायः/प्रथमः_पादः",
+    "status": "Independent local passage; rule-relative visibility; इर्वत्याः electronic variant not adopted"
+  },
+  {
+    "corpus": "Mahābhāṣya / Vārttika",
+    "identifier": "4.2.35 / 5350–5351",
+    "text": "ठञ्प्रकरणे तदस्मिन्वर्तत इति नवयज्ञादिभ्य उपसंख्यानम्; पूर्णमासादण्",
+    "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/चतुर्थोऽध्यायः/द्वितीयः_पादः",
+    "status": "Independent electronic passage; separate from original sūtra; spelling normalized in excerpt, displayed ठञ्ञ् recorded"
+  },
+  {
+    "corpus": "Kāśikā-reported supplementary proposition",
+    "identifier": "6.1.222",
+    "text": "चावतद्धित इति वक्तव्यम्",
+    "source": "https://sa.wikisource.org/wiki/काशिका/षष्ठोऽध्यायः/प्रथमः_पादः",
+    "status": "Reported by Kāśikā and corroborated by Nyāsa; independent Bhāṣya attribution not verified"
+  },
+  {
+    "corpus": "Dhātupāṭha secondary index",
+    "identifier": "1.1080",
+    "text": "ह्वृ कौटिल्ये",
+    "source": "https://sanskritvidya.com/dhatu/hvr",
+    "status": "Reexamination of earlier position; no unique coverage increase; accented primary witness not checked"
+  },
+  {
+    "corpus": "Paribhāṣā reported by Kāśikā",
+    "identifier": "6.1.223",
+    "text": "स्वरविधौ व्यञ्जनमविद्यमानम्",
+    "source": "https://sa.wikisource.org/wiki/काशिका/षष्ठोऽध्यायः/प्रथमः_पादः",
+    "status": "Number 37 reported; separate original paribhāṣā source not independently checked"
+  }
+]

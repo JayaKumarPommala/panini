@@ -1,0 +1,45 @@
+[
+  {
+    "corpus": "Mahābhāṣya",
+    "id": "1.3.14.1",
+    "original": "क्रियाव्यतिहार इति वक्तव्यम्",
+    "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/1/03/14_1.3.12-1.3.93/",
+    "status": "Direct local proposition and debate; no final replacement of master text"
+  },
+  {
+    "corpus": "Mahābhāṣya / Vārttika",
+    "id": "6420 (6.3.28)",
+    "original": "इद्वृद्धौ विष्णोः प्रतिषेधः",
+    "source": "https://ashtadhyayi.com/bhashya/65",
+    "status": "Direct local numbered proposition; supplementary, not Sūtrapāṭha"
+  },
+  {
+    "corpus": "Gaṇapāṭha",
+    "id": "246 (7.3.20)",
+    "original": "अनुशतिकादिः",
+    "source": "https://ashtadhyayi.com/dhatu?page=ganapath&search=%E0%A4%B2%E0%A5%8B%E0%A4%95",
+    "status": "Direct group display; witness-dependent; includes अनुसंचरण and स्यहत्; no new unique coverage claim"
+  },
+  {
+    "corpus": "Dhātupāṭha",
+    "id": "1.992",
+    "original": "क्रुश आह्वाने रोदने च",
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha.html",
+    "status": "Direct unaccented display; Nyāsa 856 numbering distinct"
+  },
+  {
+    "corpus": "Dhātupāṭha",
+    "id": "4.99",
+    "original": "तमु काङ्क्षायाम्",
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha.html",
+    "status": "Alternate display ग्लानौ; reconcile numbering and sense; not merged",
+    "additional_source": "https://www.bhagavadgita.org.in/dhatu?root=%E0%A4%A4%E0%A4%AE%E0%A5%8D"
+  },
+  {
+    "corpus": "Padamañjarī",
+    "id": "6.3.28",
+    "original": "मै० सं० १.४.१४ (reported)",
+    "source": "https://ashtadhyayi.com/padamanjari/24",
+    "status": "Commentary reports Vedic source; original Saṃhitā not independently retrieved"
+  }
+]

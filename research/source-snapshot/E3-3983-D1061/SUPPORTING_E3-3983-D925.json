@@ -1,0 +1,54 @@
+{
+  "scope": "Local evidence only; no global coverage increment",
+  "Gaṇapāṭha": {
+    "33": {
+      "text": "लोहित नील हरित पीत मद्र फेन मन्द",
+      "source": "https://sa.wikisource.org/wiki/अष्टाध्यायी-गणपाठः",
+      "locator": "182–184",
+      "note": "operative reallocation disputed"
+    },
+    "130": {
+      "text": "उत्सङ्ग उडुप उत्पत पिटक",
+      "source": "https://sa.wikisource.org/wiki/अष्टाध्यायी-गणपाठः",
+      "locator": "454–456",
+      "note": "Tattvabodhinī and Vasu alternate lists retained"
+    },
+    "232": {
+      "text": "यव दल्मि ऊर्मि भूमि कृमि क्रुञ्चा वशा द्राक्षा ध्रजि ध्वजि सञ्जि इक्षु मधु द्रुम मण्ड धूम",
+      "source": "https://sa.wikisource.org/wiki/अष्टाध्यायी-गणपाठः",
+      "locator": "758–760",
+      "note": "open group; Kāśikā also हरित् ककुत् गरुत्"
+    }
+  },
+  "Dhātupāṭha": {
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha.html",
+    "entries": {
+      "6.53": "मृड सुखने",
+      "9.51": "मृद क्षोदे",
+      "9.52": "मृड सुखे च मृड च",
+      "9.53": "गुध रोषे",
+      "9.54": "कुष निष्कर्षे",
+      "9.58": "क्लिशू विबाधने",
+      "4.14": "गुध परिवेष्टने"
+    },
+    "note": "Numbered positions seen; lexical alignment and alternate roots not fully resolved"
+  },
+  "Mahābhāṣya": {
+    "1.2.7": {
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/प्रथमोऽध्यायः/द्वितीयः_पादः",
+      "locator": "172–178",
+      "note": "restriction of comparable seṭ class"
+    },
+    "3.1.13": {
+      "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/3/01/",
+      "locator": "927–941",
+      "vārttikas": {
+        "1748": "लोहितडाज्भ्यः क्यष्वचनम्",
+        "1749": "भृशादिष्वितराणि"
+      }
+    }
+  },
+  "Māheśvara Sūtras": "Inherited evidence retained; no fresh collation",
+  "Uṇādi": "Inherited evidence retained",
+  "Nyāsa": "Substantive for 1.2.7,2.3.15,3.1.13,7.3.13,8.2.9; headings only for 4.4.15,5.4.9,6.3.22"
+}

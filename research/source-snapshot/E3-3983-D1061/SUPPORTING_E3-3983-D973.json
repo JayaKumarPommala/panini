@@ -1,0 +1,19 @@
+{
+  "RV_5.69.2": {
+    "form": "तिसृ॒णां",
+    "source": "https://www.vedicsamhita.in/vedas/rigveda/5/69",
+    "status": "short vowel attested; not madhyandina context"
+  },
+  "Manu_11.7": {
+    "commentary": "त्रैवर्षिकं धान्यं निहितं",
+    "edition": "traivāriṣikaṃ bhaktaṃ paryāptaṃ",
+    "source": "https://www.wisdomlib.org/hinduism/book/manusmriti-with-manubhashya-sanskrit/d/doc1649034.html",
+    "status": "variant unresolved"
+  },
+  "Mahabhasya_8.1.9": {
+    "source": "https://sanskritvidya.com/library/mahabhasya/31/2",
+    "sections": "237–255",
+    "status": "direct local discussion"
+  },
+  "prior_supporting_corpora": "Preserved without new unique coverage claims"
+}

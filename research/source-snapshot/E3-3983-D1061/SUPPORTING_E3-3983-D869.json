@@ -1,0 +1,36 @@
+{
+  "scope": "Local supporting evidence; no unique global coverage increase claimed",
+  "Mahābhāṣya": [
+    {
+      "rule": "5.4.5",
+      "excerpt": "सामिवचने प्रतिषेधानर्थक्यम् प्रकृत्यभिहितत्वात्",
+      "source": "https://sanskritvidya.com/library/mahabhasya/22",
+      "status": "Independent local passage read; alternative Kāśikā theory retained"
+    },
+    {
+      "rule": "8.2.5",
+      "excerpt": "तस्य सिद्धत्वम् वक्तव्यम्",
+      "source": "https://sanskritvidya.com/library/mahabhasya/32/2",
+      "status": "Related ekādeśa accent visibility discussion"
+    }
+  ],
+  "Vārttikas": [
+    {
+      "rule": "5.4.5",
+      "number": "5903 in rule-linked display",
+      "source": "https://sanskritvidya.com/panini/5/4/5",
+      "status": "Separate from original"
+    }
+  ],
+  "Dhātupāṭha": [
+    {
+      "id": "1.640",
+      "text": "चरँ गत्यर्थाः; चरतिर्भक्षणार्थोऽपि (accent omitted here)",
+      "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html?lang=sa",
+      "status": "HTML accented index examined; alternate glosses retained"
+    }
+  ],
+  "Gaṇapāṭha": "Dvārādi membership of śvan reported by Kāśikā 7.3.8; independent list not freshly authenticated",
+  "Māheśvara": "Previous evidence retained; no fresh collation",
+  "Uṇādi": "Previous evidence retained"
+}

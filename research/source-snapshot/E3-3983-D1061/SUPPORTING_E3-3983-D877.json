@@ -1,0 +1,30 @@
+{
+  "scope": "Local supporting evidence only; no global unique increase",
+  "Dhātupāṭha": {
+    "1.844": "ञिमिदा स्नेहने",
+    "4.158": "ञिमिदा स्नेहने",
+    "1.425": "टुवेपृ कम्पने",
+    "1.1151": "डुपचष् पाके",
+    "1.863": "वृधुँ॒ वृधौ॑ (accented index; Kāśikā वृधु वृद्धौ, Nyāsa 759)",
+    "urls": [
+      "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha.html",
+      "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html?lang=sa"
+    ]
+  },
+  "Mahābhāṣya": {
+    "1.3.5": {
+      "url": "https://ashtadhyayi.com/bhashya/13",
+      "status": "Heading followed by dash; no substantive commentary recovered; no inference of manuscript absence"
+    }
+  },
+  "Vārttika": {
+    "5.3.4": "Nyāsa reports tadādi rule, independent Vārttika witness not checked",
+    "4.4.9": "Tattvabodhinī reports alternative reading and Vārttika objection; original not independently checked"
+  },
+  "Kāśikā": "8 local passages",
+  "Nyāsa": "8 local passages",
+  "Gaṇapāṭha": "No fresh independent collation",
+  "Māheśvara Sūtras": "Prior evidence retained",
+  "Uṇādi": "Prior evidence retained",
+  "Vedic sources": "Examples under 3.4.8 and 7.4.8 are commentary-attested; original loci not authenticated"
+}

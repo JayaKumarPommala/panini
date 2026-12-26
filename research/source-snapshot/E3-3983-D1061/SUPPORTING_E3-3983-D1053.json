@@ -1,0 +1,65 @@
+[
+  {
+    "corpus": "Taittirīya Saṃhitā / Bhaṭṭabhāskara",
+    "id": "7.1.10",
+    "original": "सम्प्रति यज्ञो यत्पञ्चरात्रः",
+    "source": "https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/1/10_pancharAtravidhiH/",
+    "status": "Saṃhitā, Pada and commentary inspected; neither deficient nor excessive sense, not a universal midpoint"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "1.96.5",
+    "original": "द्यावा॒क्षामा॑",
+    "source": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.९६",
+    "status": "Saṃhitā and Pada located; supports div substitute reading"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "10.170.2",
+    "original": "द॒स्यु॒हन्त॑मम्",
+    "source": "https://vmlt.in/rigveda/10/170",
+    "status": "Saṃhitā and Pada located"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "6.16.15",
+    "original": "दस्युहन्तमम्",
+    "source": "https://vmlt.in/rigveda/06/016/15",
+    "status": "Saṃhitā and Pada located"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "8.5.39",
+    "original": "भूरिदावत्तरः",
+    "source": "https://vedshala.org/hi/rigveda/8/5",
+    "status": "Saṃhitā and Pada located; compare Pramāṇa Pada spelling"
+  },
+  {
+    "corpus": "Ṛgveda",
+    "id": "1.84.6",
+    "original": "रथीतरः",
+    "source": "https://vedshala.org/rigveda/1/84/6",
+    "status": "Saṃhitā and Pada variant रथिऽतरः recorded"
+  },
+  {
+    "corpus": "Mahābhāṣya / supplementary proposition",
+    "id": "8.2.17 local A",
+    "original": "भूरिदाव्नस्तुड् वक्तव्यः",
+    "source": "https://ashtadhyayi.com/bhashya/80?scroll=bhashya-82017",
+    "status": "Direct indexed Sanskrit excerpt"
+  },
+  {
+    "corpus": "Mahābhāṣya / supplementary proposition",
+    "id": "8.2.17 local B",
+    "original": "रथिन इर्द्वक्तव्यः",
+    "source": "https://ashtadhyayi.com/bhashya/80?scroll=bhashya-82017",
+    "status": "Direct indexed Sanskrit excerpt, damaged spelling compared to Kāśikā ईद्रथिनः"
+  },
+  {
+    "corpus": "Kāśikā / Bhāṣāvṛtti supplementary",
+    "id": "3.1.22",
+    "original": "सूचिसूत्रिमूत्र्यट्यर्त्त्यशूर्णोतीनामुपसंख्यानम्",
+    "source": "https://sa.wikisource.org/wiki/काशिका/तृतीयोऽध्यायः_/प्रथमः_पादः",
+    "status": "Commentary-reported seven-root list; transmitted spellings differ; Mahābhāṣya independent locator pending"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "checkpoint": "E3-3983-D941",
+  "fresh_local": {
+    "Mahabhasya": [
+      "3.1.14 (1750)",
+      "6.3.23 (6414, excerpt only)",
+      "7.3.14",
+      "8.4.7"
+    ],
+    "Ganapatha": [
+      "Group 16, Yājakādi: compare 3 displays; no canonical union"
+    ],
+    "Dhatupatha": {
+      "commentary_number_to_accented_edition": [
+        {
+          "nyasa": 1067,
+          "position": "2.62",
+          "text": "रुदिँर् अश्रुविमोच॒ने"
+        },
+        {
+          "nyasa": 1064,
+          "position": "2.59",
+          "text": "विदँ ज्ञाने॑"
+        },
+        {
+          "nyasa": 1530,
+          "position": "9.66",
+          "text": "मुषँ स्तेये॑"
+        },
+        {
+          "nyasa": 1533,
+          "position": "9.71",
+          "text": "ग्रहँ॑ उपादा॒ने"
+        },
+        {
+          "nyasa": 1068,
+          "position": "2.63",
+          "text": "ञिष्व॒पँ श॒ये"
+        },
+        {
+          "nyasa": 1413,
+          "position": "6.149",
+          "text": "प्र॒छँ ज्ञी॒प्साया॑म्"
+        }
+      ],
+      "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_svara.html",
+      "status": "Six selected positions directly inspected; numbering alignment by root and sense only; grah apādāna/upādāna and pracch/prach spelling noted; no complete lexical audit."
+    },
+    "Maheshvara": "Inherited evidence only; no new verification",
+    "Varttika": [
+      "1750 independently located; 6414 independently located excerpt; 2.2.9 supplementary items commentary-reported; 8.4.7 additional restriction discussed in Bhāṣya"
+    ]
+  },
+  "no_global_unique_increase_claimed": true,
+  "sources": [
+    "https://advocatetanmoy.com/panini-astadhyayi-gana-patha/",
+    "https://akshara.ru/sutraani/8/4/7",
+    "https://ashtadhyayi.com/bhashya/30",
+    "https://ashtadhyayi.com/bhashya/65",
+    "https://ashtadhyayi.com/ganapath",
+    "https://ashtadhyayi.com/sutraani/3/1/14",
+    "https://sanskritvidya.com/library/ganapatha/11",
+    "https://sanskritvidya.com/panini/1/2/8",
+    "https://sanskritvidya.com/panini/7/3/14",
+    "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/kAshikA/nyAsaH/10/",
+    "https://www.ashtadhyayi.com/bhashya/84?scroll=bhashya-84002",
+    "https://www.ashtadhyayi.com/nyaas/28"
+  ]
+}

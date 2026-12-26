@@ -1,0 +1,59 @@
+{
+  "Mahābhāṣya": [
+    {
+      "id": "1.1.8",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/प्रथमोऽध्यायः/प्रथमः_पादः",
+      "note": "Mouth/nose terms and alternative compound analyses"
+    },
+    {
+      "id": "2.2.8",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/द्वितीयोऽध्यायः/द्वितीयः_पादः",
+      "note": "M.2.430–431; genitive licensing classes"
+    },
+    {
+      "id": "3.1.8",
+      "source": "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/mahA-bhAShyam/sarva-prastutiH/3/01/",
+      "note": "c marker purpose debate, local excerpt only"
+    }
+  ],
+  "Vārttikas": [
+    {
+      "id": 1346,
+      "text": "कृद्योगा च",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/द्वितीयोऽध्यायः/द्वितीयः_पादः"
+    },
+    {
+      "id": 1347,
+      "text": "तत्स्थैश्च गुणैः",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/द्वितीयोऽध्यायः/द्वितीयः_पादः"
+    },
+    {
+      "id": 1348,
+      "text": "न तु तद्विशेषणैः",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/द्वितीयोऽध्यायः/द्वितीयः_पादः"
+    },
+    {
+      "id": "3.1.8",
+      "text": "क्यचि मान्ताव्ययप्रतिषेधो वक्तव्यः",
+      "status": "Kāśikā reported; independent Vārttika attribution pending"
+    },
+    {
+      "id": "7.3.8",
+      "text": "इकारादिग्रहणम्",
+      "status": "Kāśikā reported extension; not original rule"
+    }
+  ],
+  "Gaṇapāṭha": {
+    "source": "https://sanskritvidya.com/hi/library/ganapatha/6",
+    "note": "Dvārādi enumeration contains श्व, supporting lexical link; no global unique coverage increase"
+  },
+  "Dhātupāṭha": {
+    "status": "No independent new collation; Nyāsa 4.1.8 cites पद गतौ, serial 1169 in alternate display"
+  },
+  "Māheśvara": {
+    "status": "Prior evidence preserved"
+  },
+  "Uṇādi": {
+    "status": "Prior evidence preserved"
+  }
+}

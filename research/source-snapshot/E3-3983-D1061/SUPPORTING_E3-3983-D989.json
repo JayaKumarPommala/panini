@@ -1,0 +1,27 @@
+{
+  "Mahābhāṣya": {
+    "1.1.10": "https://ashtadhyayi.com/bhashya/4",
+    "1.2.48": "https://sa.wikisource.org/wiki/महाभाष्यम्/प्रथमोऽध्यायः/द्वितीयः_पादः",
+    "8.4.9": "No independent discussion in inspected display; 8.4.10 separate proposition"
+  },
+  "Gaṇapāṭha": {
+    "group_139_sources": [
+      "https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/gaNapAThaH/",
+      "https://sanskritvidya.com/library/ganapatha/1"
+    ],
+    "Kāśikā": "अक्षद्यूत जानुप्रहृत जङ्घाप्रहृत पादस्वेदन कण्टकमर्दन गतागत यातोपयात अनुगत",
+    "additional_entries": "जङ्घाप्रहत; गतानुगत",
+    "variant": "पादखेदन / पादस्वेदन; no canonical choice"
+  },
+  "Vedic": {
+    "RV_2.1.1": "https://rigveda.sanatana.in/describe/rikMandala/2.1.1",
+    "RV_4.12.6": "https://indike.org/pramana/in.veda.samhita.rg%21padapatha.4.12.6",
+    "RV_10.126.8": "https://vedshala.org/rigveda/10/126/8?b=sayana-rv",
+    "Paippalāda_2.10.4": "reported only; long vowel not directly checked",
+    "pratarāṃ_naya": "not located"
+  },
+  "Māheśvara": "ac/hal boundary reconsidered through 1.1.10; prior corpus retained",
+  "Dhātupāṭha": "prior evidence retained; no new independent positions",
+  "Vārttika": "Mahābhāṣya 1.2.48 discussion of kap separately recorded; not claimed new numbered proposition",
+  "Uṇādi": "prior evidence retained"
+}

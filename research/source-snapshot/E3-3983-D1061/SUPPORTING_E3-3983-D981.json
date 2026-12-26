@@ -1,0 +1,56 @@
+{
+  "scope": "Local supporting-corpus reexamination; no globally unique coverage increment asserted",
+  "Kāśikā": "Eight local passages",
+  "Nyāsa": {
+    "substantive": [
+      "1.3.12",
+      "2.3.20",
+      "5.3.9",
+      "6.3.25",
+      "7.3.17",
+      "8.2.13"
+    ],
+    "unavailable": [
+      "3.1.17",
+      "4.3.4 (heading only)"
+    ]
+  },
+  "Mahābhāṣya": {
+    "4.3.4": {
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/चतुर्थोऽध्यायः/तृतीयः_पादः",
+      "propositions": {
+        "5449": "अर्धाद्यद्विधाने सपूर्वाट्ठञ्ञ्",
+        "5450": "दिक्पूर्वपदाद्यच्च"
+      },
+      "status": "Direct electronic passage; doubled ñ spelling as displayed"
+    },
+    "5.3.9": {
+      "source": "https://sanskritvidya.com/panini/5/3/9",
+      "proposition": "5808 पर्यभिभ्यां च सर्वोभयार्थे"
+    },
+    "6.3.25": {
+      "source": "https://sanskritvidya.com/panini/6/3/25",
+      "propositions": {
+        "6415": "ऋकारान्तानां द्वन्द्वे पुत्र उपसंख्यानम्",
+        "6416": "कार्यी चानिर्दिष्टः",
+        "6417": "अविशेषेण पितृपितामहादिष्वतिप्रसङ्गः"
+      },
+      "status": "Objections and responses separated; not all operative prescriptions"
+    }
+  },
+  "Dhātupāṭha": {
+    "source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html",
+    "entries": {
+      "2.11": "आसँ॒ उप॒वेश॑ने",
+      "2.13": "वसँ॒ आ॒च्छाद॑ने",
+      "2.25": "षूङ् प्राणिगर्भविमोच॒ने",
+      "2.26": "शीङ् स्वप्ने॑"
+    },
+    "status": "Four numbered positions locally compared with Nyāsa; numbering alignment with Nyāsa 1021/1023/031/1032 remains uncertain"
+  },
+  "Gaṇapāṭha": "3.1.17 LSK reports तत्करोति तदाचष्टे as gaṇasūtra; independent list witness not checked",
+  "Māheśvara Sūtras": "Inherited; local 6.3.25 uses aṇ class, not a new sequence collation",
+  "Uṇādi": "Inherited",
+  "R1–R4": "All predecessor archive members retained; standalone records not located/revalidated",
+  "complete_audits": 0
+}

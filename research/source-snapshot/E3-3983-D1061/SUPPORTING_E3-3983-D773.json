@@ -1,0 +1,34 @@
+{
+  "Mahabhasya": [
+    {
+      "id": "8.1.4",
+      "url": "https://sanskritvidya.com/hi/library/mahabhasya/31",
+      "finding": "nitya as repeated action, not permanence",
+      "status": "local direct passage read"
+    },
+    {
+      "id": "5.2.4",
+      "url": "https://akshara.ru/sutraani/5/2/4",
+      "finding": "5699 तिलादिभ्यः खञ्ञ्च; 5701 उमाभङ्गयोरधान्यत्वात्; both appear in objection sequence; ending conclusion not independently located",
+      "status": "partial; separate from original"
+    }
+  ],
+  "Ganapatha": [
+    {
+      "id": "4.1.4",
+      "group": "45",
+      "url": "https://ashtadhyayi.com/ganapath",
+      "variants": "दंष्ट्रा, पूर्वापिहाणा and spelling variations compared with local Kāśikā"
+    },
+    {
+      "id": "7.3.4",
+      "group": "244",
+      "url": "https://ashtadhyayi.com/ganapath?highlight=%E0%A4%B0%E0%A4%B5&scroll=ganapath-11&search=",
+      "variants": "स्वग्राम, स्वाध्याय, श्वस्; स्वादु/मृदु separated vs स्वादुमृदु; commentary treats स्वाध्याय as redundant"
+    }
+  ],
+  "Māheśvara": "Prior evidence retained; no fresh comparison",
+  "Dhātupāṭha": "Prior evidence retained; no fresh comparison",
+  "Uṇādi": "Prior evidence retained; no fresh comparison",
+  "supporting_unique_increase": 0
+}

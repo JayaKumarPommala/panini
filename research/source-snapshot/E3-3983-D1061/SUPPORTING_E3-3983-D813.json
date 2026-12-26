@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-25",
+  "note": "Local corroboration; not unique corpus coverage increase. Original and supplementary layers separate.",
+  "dhatupatha": {
+    "source": "https://thevyasa.in/dhatupatha/",
+    "entry": "6.93 कुटँ कौटि॑ल्ये",
+    "kashika_interval": "1367–1402 in Wikisource commentary numbering; end not independently verified in this run"
+  },
+  "vārttikas": [
+    {
+      "id": "5024",
+      "text": "धातुसंबन्धे प्रत्ययस्य यथाकालविधानात्सिद्धम्",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/तृतीयोऽध्यायः/चतुर्थः_पादः"
+    },
+    {
+      "id": "5025",
+      "text": "उपपदस्य तु कालान्यत्वम्",
+      "source": "https://sa.wikisource.org/wiki/महाभाष्यम्/तृतीयोऽध्यायः/चतुर्थः_पादः"
+    }
+  ],
+  "reported_supplements": [
+    {
+      "rule": "1.2.1",
+      "text": "व्यचेः कुटादित्वमनसीति वक्तव्यम्"
+    },
+    {
+      "rule": "6.3.9",
+      "text": "हृद्द्युभां ङेः"
+    },
+    {
+      "rule": "7.4.1",
+      "text": "उपधाह्रस्वत्वे णेर्णिच्युपसङ्ख्यानम्"
+    }
+  ],
+  "unchanged": "Māheśvara, Gaṇapāṭha, Uṇādi not freshly collated."
+}

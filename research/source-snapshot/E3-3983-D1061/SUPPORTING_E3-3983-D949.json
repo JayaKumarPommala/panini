@@ -1,0 +1,60 @@
+{
+  "checkpoint": "E3-3983-D949",
+  "dhatupatha_revisited": [
+    {
+      "id": "4.73",
+      "text": "म॒नँ॒ ज्ञाने॑",
+      "for": "2.3.17"
+    },
+    {
+      "id": "8.9",
+      "text": "मनुँ॒ अव॒बोध॑ने",
+      "for": "2.3.17"
+    },
+    {
+      "id": "9.21",
+      "text": "शॄ हिं॒साया॑म्",
+      "for": "7.4.12"
+    },
+    {
+      "id": "9.22",
+      "text": "पॄ पालनपूर॒णयोः॑",
+      "for": "7.4.12"
+    },
+    {
+      "id": "9.26",
+      "text": "दॄ वि॒दार॑णे",
+      "for": "7.4.12"
+    }
+  ],
+  "dhatupatha_source": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_svara.html",
+  "supplementary": [
+    {
+      "rule": "2.3.17",
+      "identifier": "1491 (electronic edition)",
+      "text": "मन्यकर्मणि प्रकृष्य कुत्सितग्रहणम्",
+      "source": "https://sanskritvidya.com/panini/2/3/17",
+      "status": "direct Bhāṣya display"
+    },
+    {
+      "rule": "3.1.15",
+      "text": "हनुचलने इति वक्तव्यम्; तपसः परस्मैपदं च",
+      "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.15.htm",
+      "status": "commentary-reported; independent Bhāṣya body not obtained"
+    },
+    {
+      "rule": "6.4.3",
+      "text": "नामि दीर्घ आमि चेत्स्यात्कृते दीर्घे न नुड् भवेत्",
+      "source": "https://sanskritvidya.com/panini/6/4/3",
+      "status": "Bhāṣya verse proposition separately registered"
+    },
+    {
+      "rule": "7.4.12",
+      "text": "ॠतां ह्रस्वत्वमित्त्वप्रतिषेधार्थम्",
+      "source": "https://sanskritvidya.com/panini/7/4/12",
+      "status": "direct Bhāṣya display"
+    }
+  ],
+  "mahesvara_ganapatha_unadi": "Inherited evidence retained; no fresh local group audit this run.",
+  "unique_increase": null
+}

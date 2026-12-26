@@ -1,0 +1,61 @@
+{
+  "Kāśikā": {
+    "rules": [
+      "1.3.7",
+      "2.3.12",
+      "3.4.9",
+      "4.4.12",
+      "5.4.7",
+      "6.3.20",
+      "7.3.11",
+      "8.4.5"
+    ],
+    "status": "8 local passages"
+  },
+  "Nyāsa": {
+    "substantive": [
+      "1.3.7",
+      "2.3.12",
+      "3.4.9",
+      "5.4.7",
+      "6.3.20",
+      "7.3.11",
+      "8.4.5"
+    ],
+    "heading_only": [
+      "4.4.12"
+    ]
+  },
+  "Mahābhāṣya": {
+    "rule": "2.3.12",
+    "url": "https://sanskritvidya.com/panini/2/3/12",
+    "vārttikas": {
+      "1480": "अध्वन्यर्थग्रहणम्",
+      "1481": "आस्थितप्रतिषेधश्च"
+    },
+    "status": "Separate supplementary propositions in electronic presentation; not original sūtras"
+  },
+  "Vākyapadīya": {
+    "url": "https://sa.wikisource.org/wiki/वाक्यपदीयम्_(सवृत्ति)/तृतीयः_भागः_(पदकाण्डम्-१)",
+    "status": "Vṛtti corroborates both propositions and road-role distinction"
+  },
+  "Gaṇapāṭha": {
+    "group": "136 वेतनादि",
+    "url": "https://ashtadhyayi.com/ganapath?highlight=%E0%A4%AD%E0%A4%BE&scroll=ganapath-177&search=",
+    "status": "Separate electronic group compared with embedded Kāśikā; no canonical union",
+    "differences": "वाह/वाहन, अर्धवाह/अर्धवाहन, वेस/वेश; group 136 additional उपदेश, स्फिज्, स्फिज, उपस्थ, उपहस्त; Kāśikā has उपवेष, स्रक्."
+  },
+  "Dhātupāṭha": {
+    "url": "https://sanskritdocuments.org/doc_z_misc_major_works/dhatupatha_index_svara.html",
+    "positions": {
+      "1.643": "जीवँ प्राणधार॒णे"
+    },
+    "status": "Revisited position; no novel corpus coverage"
+  },
+  "Māheśvara": {
+    "url": "https://sanskritdocuments.org/doc_shiva/nandikeshvarakAshikA.html",
+    "status": "All 14 sequences in Nandikeśvara Kāśikā notes, lines 161–190, inspected; not independent manuscript authentication; cosmological commentary separate; चु/टु use udit class convention."
+  },
+  "Uṇādi": "Inherited only",
+  "R1–R4": "Inherited evidence preserved; standalone records not identified in predecessor archive; not reaudited."
+}
