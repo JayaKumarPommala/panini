@@ -1,0 +1,94 @@
+rule_id	native_mapping	coordinator_dispatch	family	qualification
+1.1.4	designations.grade_before: block grade when root deletion before ārdhadhātuka is established	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.5	designations.grade_before: block grade before kit, git or ṅit suffixes	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.6	designations.grade_before: block grade for dīdhī, vevī and the iṭ augment	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.9	metarules.savarna_pair: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.10	metarules.savarna_pair: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.44	metarules.optional_instruction: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.49	metarules.instruction_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.50	metarules.closest_substitute: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.51	metarules.grade_ik: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.54	metarules.replace_initial: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.56	metarules.retained_features: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.57	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+1.1.58	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+1.1.59	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+1.1.60	metarules.lopa: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.61	metarules.lopa: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.62	metarules.affix_effect: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.63	metarules.affix_effect: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.66	metarules.instruction_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.67	metarules.instruction_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.68	metarules.expression_matches: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.69	metarules.eligible_savarna: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.70	metarules.tapara: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.71	metarules.pratyahara: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.72	metarules.ending_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.32	metarules.svarita_initial: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.41	metarules.aprkta: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.43	metarules.upasarjana: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.53	meta_030.conventional_features: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.54	meta_030.conventional_derivation: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.55	meta_030.evaluate_yoga_hypothesis: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.56	meta_030.conventional_meaning: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.57	meta_030.usage_meaning: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.69	meta_030.mixed_gender_retention: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.3.2	it_rules.identify: declared nasalized vowels	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.3	it_rules.identify: final consonant in a typed instruction	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.4	it_rules.identify: retain final tusma in vibhakti	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.5	it_rules.identify: initial ñi, ṭu, ḍu in a typed dhātu	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.6	it_rules.identify: initial ṣ of a suffix	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.7	it_rules.identify: initial cuṭū of a suffix with explicit retention	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.8	it_rules.identify: initial laśaku of a suffix excluding taddhita	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.10	metarules.yathasamkhya: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.3.11	meta_028.adhikara_marked: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
+1.4.2	paribhasha.equal_strength_pair: bounded explicit-context operation	specialized_typed_query	paribhasha	typed native invocation; not an automatic state edit
+1.4.13	samjna.anga: prescribed suffix base	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.14	samjna.pada: final suP or tiṄ	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.101	metarules.ting_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.102	metarules.ting_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.103	metarules.sup_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.104	metarules.ting_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.105	metarules.verb_person: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.107	metarules.verb_person: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.108	metarules.verb_person: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.109	metarules.speech_boundary: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.110	metarules.speech_boundary: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+2.4.19	meta_030.neuter_domain: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+3.4.1	meta_030.temporal_licence: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+3.4.4	meta_030.repeated_root: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+3.4.5	meta_030.coordinated_root: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+3.4.75	meta_030.unadi_role_eligible: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+4.2.66	meta_030.prokta_subject_use: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+5.3.119	meta_030.tadraja: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+6.1.68	feminine.inflect_ap: singular nominative	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+6.1.69	nominal_derivation.derive: short-a address consonant deletion	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.1.85	meta_029.joint_edges: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+6.1.86	meta_029.joint_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+6.1.102	nominal_derivation.derive: selected plural endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.1.103	nominal_derivation.derive: masculine śas substitution	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.1.107	nominal_derivation.derive: a-stem accusative singular	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.4.3	nominal_derivation.derive: genitive plural lengthening	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.4.8	neuter.inflect_neuter: plural strong stem	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+6.4.22	meta_028.asiddhavat_visible: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
+7.1.9	nominal_derivation.derive: bhis substitution	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.12	nominal_derivation.derive: selected a-stem endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.13	nominal_derivation.derive: dative singular	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.18	feminine.inflect_ap: dual ī	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.1.19	neuter.inflect_neuter: dual ī	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.1.20	neuter.inflect_neuter: plural śi	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.1.24	neuter.inflect_neuter: a-stem singular	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.1.54	nominal_derivation.derive and feminine.inflect_ap: genitive plural	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.72	neuter.inflect_neuter: num in plural	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.3.101	verbs.conjugate: thematic lengthening in first person	specialized_typed_query	verbs	typed native invocation; not an automatic state edit
+7.3.102	nominal_derivation.derive: selected yañ endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.3.103	nominal_derivation.derive: selected jhal plural endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.3.104	nominal_derivation.derive: os	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.3.105	feminine.inflect_ap: instrumental singular and os	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.3.106	feminine.inflect_ap: address singular	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.3.113	feminine.inflect_ap: selected ṅit endings	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.3.116	feminine.inflect_ap: locative singular	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+8.2.1	meta_028.purvatrasiddha_visible: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
+8.2.2	meta_029.final_n_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+8.2.3	meta_029.mu_visible: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+8.3.59	nominal_derivation.derive: locative plural retroflexion	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
